@@ -1,7 +1,7 @@
 {
-  "version": "1.9.7",
-  "date": "2026-10-25",
-  "notes": "- **Comunidad**: ahora podés seguirnos y sumarte desde el programa. Agregamos botones de **Instagram** (@fps_matrix) y **Discord** en el pie de página (en todas las pestañas) y en \"Acerca de\", para novedades, ayuda y hablar con otros jugadores.",
-  "zip": "v1.9.7/NivelGamer-Windows.zip",
-  "sig": "v1.9.7/FPSMatrix.exe.sig"
+  "version": "2.1.0",
+  "date": "2026-12-08",
+  "notes": "- **FPSMatrix 2.1**: nueva pestaña **Autoajuste**.\n- **Analizador de tirones**: además del FPS promedio, ves el 1% más bajo, si los cuadros salen parejos y la causa probable de cada tirón, con el arreglo.\n- **Autoajuste A/B** (Pro): FPSMatrix prueba dos configuraciones con tus FPS reales y se queda con la que más rinde. Todo se puede deshacer.\n- **Simulador de mejoras**: elegí otra placa, procesador o más RAM y mirá cuántos FPS ganarías en tus juegos.\n- Incluye todo lo de la 2.0: diseño nuevo, pestaña **Rendimiento** (overlay de FPS, Modo torneo, Modo streamer, perfiles automáticos), **Salud de la PC**, asistente experto, aviso de driver de video y **FPSMatrix Pro** (Afinador, Modo partida, Estadísticas y Autoajuste A/B, con 7 días de prueba gratis). Lo demás sigue gratis.",
+  "zip": "v2.1.0/NivelGamer-Windows.zip",
+  "sig": "v2.1.0/FPSMatrix.exe.sig"
 }

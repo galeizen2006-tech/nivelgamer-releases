@@ -3,11 +3,12 @@
 Benchmark gratuito para Windows: mide tu PC, te da un puntaje con rango tipo ranking
 y te dice qué juegos puedes jugar y a cuántos FPS en calidad alta, media y baja.
 Incluye una guía para empezar en el gaming de PC, un asistente y optimizaciones
-reversibles de Windows.
+reversibles de Windows. FPSMatrix Pro (opcional, con 7 días de prueba) suma el Afinador,
+el Modo partida, las Estadísticas y el Autoajuste A/B.
 
 ## Descargar
 
-**[Descargar FPSMatrix 1.9.7 para Windows](https://github.com/galeizen2006-tech/nivelgamer-releases/raw/main/v1.9.7/FPSMatrix-Windows.zip)**
+**[Descargar FPSMatrix 2.1.0 para Windows](https://github.com/galeizen2006-tech/nivelgamer-releases/raw/main/v2.1.0/FPSMatrix-Windows.zip)**
 
 Descomprime el zip y abre `FPSMatrix.exe`. Funciona en Windows 10 y 11.
 
