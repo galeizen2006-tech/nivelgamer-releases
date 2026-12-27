@@ -1,7 +1,7 @@
 {
-  "version": "2.1.0",
-  "date": "2026-12-08",
-  "notes": "- **FPSMatrix 2.1**: nueva pestaña **Autoajuste**.\n- **Analizador de tirones**: además del FPS promedio, ves el 1% más bajo, si los cuadros salen parejos y la causa probable de cada tirón, con el arreglo.\n- **Autoajuste A/B** (Pro): FPSMatrix prueba dos configuraciones con tus FPS reales y se queda con la que más rinde. Todo se puede deshacer.\n- **Simulador de mejoras**: elegí otra placa, procesador o más RAM y mirá cuántos FPS ganarías en tus juegos.\n- Incluye todo lo de la 2.0: diseño nuevo, pestaña **Rendimiento** (overlay de FPS, Modo torneo, Modo streamer, perfiles automáticos), **Salud de la PC**, asistente experto, aviso de driver de video y **FPSMatrix Pro** (Afinador, Modo partida, Estadísticas y Autoajuste A/B, con 7 días de prueba gratis). Lo demás sigue gratis.",
-  "zip": "v2.1.0/NivelGamer-Windows.zip",
-  "sig": "v2.1.0/FPSMatrix.exe.sig"
+  "version": "3.0.3",
+  "date": "2026-12-27",
+  "notes": "- **FPSMatrix 3.0**: diseño nuevo. Cada pestaña es una parte de un setup en 3D, con piezas que giran y 24 paisajes de fondo (o tu propia foto).\n- **Todo gratis**: el Afinador, el Modo partida, las Estadísticas y el Autoajuste A/B ya no necesitan Pro.\n- **Marca y modelo** de tu placa de video, procesador, placa madre, RAM y discos, con el enlace al sitio oficial.\n- **Diagnóstico** de la PC: busca qué te baja los FPS y arregla lo que se puede desde el programa.\n- **Shooters**: optimización de un clic para 27 juegos y metas de FPS por juego.\n- **Estadísticas** de tus partidas, con el 1% más bajo, y más temas en el Asistente.\n- Corrige errores de la 2.1. Tus resultados se conservan.",
+  "zip": "v3.0.3/NivelGamer-Windows.zip",
+  "sig": "v3.0.3/FPSMatrix.exe.sig"
 }
