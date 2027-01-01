@@ -8,7 +8,7 @@ también son gratis.
 
 ## Descargar
 
-**[Descargar FPSMatrix 3.0.3 para Windows](https://github.com/galeizen2006-tech/nivelgamer-releases/raw/main/v3.0.3/FPSMatrix-Windows.zip)**
+**[Descargar FPSMatrix 3.0.6 para Windows](https://github.com/galeizen2006-tech/nivelgamer-releases/raw/main/v3.0.6/FPSMatrix-Windows.zip)**
 
 Descomprime el zip y abre `FPSMatrix.exe`. Funciona en Windows 10 y 11.
 
@@ -27,5 +27,6 @@ FPSMatrix antes se llamaba NivelGamer. Si ya lo tenías instalado, se actualiza 
 ## Componentes de terceros
 
 El sensor opcional de temperatura del procesador usa [PawnIO](https://github.com/namazso/PawnIO) de namazso
-(GPL v2 con excepción) y sus [módulos](https://github.com/namazso/PawnIO.Modules) (LGPL 2.1), incluidos sin modificar.
-Solo se instala si lo pides en Estadísticas. Las licencias están en la carpeta `licencias` del zip.
+(GPL v2 con excepción) y sus [módulos](https://github.com/namazso/PawnIO.Modules) (LGPL 2.1). El driver no viene en el
+programa: si lo pides, se instala con winget desde la página de su autor. Los módulos van incluidos sin modificar.
+Las licencias están en la carpeta `licencias` del zip.

@@ -1,7 +1,7 @@
 {
-  "version": "3.0.3",
-  "date": "2026-12-27",
-  "notes": "- **FPSMatrix 3.0**: diseño nuevo. Cada pestaña es una parte de un setup en 3D, con piezas que giran y 24 paisajes de fondo (o tu propia foto).\n- **Todo gratis**: el Afinador, el Modo partida, las Estadísticas y el Autoajuste A/B ya no necesitan Pro.\n- **Marca y modelo** de tu placa de video, procesador, placa madre, RAM y discos, con el enlace al sitio oficial.\n- **Diagnóstico** de la PC: busca qué te baja los FPS y arregla lo que se puede desde el programa.\n- **Shooters**: optimización de un clic para 27 juegos y metas de FPS por juego.\n- **Estadísticas** de tus partidas, con el 1% más bajo, y más temas en el Asistente.\n- Corrige errores de la 2.1. Tus resultados se conservan.",
-  "zip": "v3.0.3/NivelGamer-Windows.zip",
-  "sig": "v3.0.3/FPSMatrix.exe.sig"
+  "version": "3.0.6",
+  "date": "2027-01-01",
+  "notes": "- **Prioridad de los juegos** rehecha: un solo permiso para todos, y la tarjeta muestra la prioridad real del juego abierto.\n- **Revertir todo** ya no falla con \"Access is denied\" y devuelve más cambios a como estaban.\n- **Menos falsas alarmas de antivirus**: el programa ya no lleva adentro el driver de temperatura ni una biblioteca de Microsoft, y los comandos de administrador van a la vista.\n- El sensor de temperatura, si lo pides, se baja de la página de su autor. Windows puede pedir permiso dos veces.\n- Detecta más juegos y corrige varios errores. Tus resultados se conservan.",
+  "zip": "v3.0.6/NivelGamer-Windows.zip",
+  "sig": "v3.0.6/FPSMatrix.exe.sig"
 }
